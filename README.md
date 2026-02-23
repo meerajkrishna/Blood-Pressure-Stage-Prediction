@@ -70,9 +70,3 @@ The project involves:
 
 ---
 
-## 🙋‍♀️ Author
-Mounika Vipparty 
-Rohit Jagtap
-Rushikesh Hapse 
-Final Year Student, SmartBridge Capstone Project
-
